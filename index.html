@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería El Rincón del Lector</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>El Aventurero</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Sumérgete en un mundo de de Fantasias e Historias</h2>
+            <p>Descubre nuestra amplia selección de libros para todos los gustos y edades.</p>
+        </section>
+
+        <section id="productos">
+            <h3>Nuestras Sugerencias</h3>
+            <div class="galeria-libros">
+                <div class="libro">
+                    <img src="https://via.placeholder.com/200x300?text=Libro+1" alt="Libro 1">
+                    <h4>El Señor de los Anillos</h4>
+                    <p>Autor: J.R.R. Tolkien</p>
+                </div>
+                <div class="libro">
+                    <img src="https://via.placeholder.com/200x300?text=Libro+2" alt="Libro 2">
+                    <h4>Cien Años de Soledad</h4>
+                    <p>Autor: Gabriel García Márquez</p>
+                </div>
+                <div class="libro">
+                    <img src="https://via.placeholder.com/200x300?text=Libro+3" alt="Libro 3">
+                    <h4>1984</h4>
+                    <p>Autor: George Orwell</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h3>Contáctanos al Numero 63952712/Telf.4704543</h3>
+            <form action="#" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Libreria Mistica. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

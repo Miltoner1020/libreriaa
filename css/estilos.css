@@ -1,0 +1,181 @@
+/* Estilos Generales */
+:root {
+    --color-principal: #061222;
+    --color-secundario: #052b2a;
+    --color-fondo: #f0f4f7;
+    --color-texto: #ca5823;
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: var(--color-principal);
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-secundario);
+}
+
+/* Encabezado y Navegación */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff;
+    border-bottom: 2px solid #ddd;
+}
+
+.logo h1 {
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav a {
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--color-principal);
+}
+
+/* Contenido Principal */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Sección Hero */
+.hero {
+    text-align: center;
+    background-color: var(--color-secundario);
+    color: #fff;
+    padding: 4rem;
+    border-radius: 8px;
+}
+
+.hero h2 {
+    color: #fff;
+    font-size: 2.5rem;
+}
+
+/* Galería de Libros con Grid */
+.galeria-libros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.libro {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.libro img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Formulario de Contacto */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 1rem;
+}
+
+form input, form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+form button {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: none;
+    background-color: var(--color-principal);
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+form button:hover {
+    background-color: #2a3e51;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: var(--color-principal);
+    color: #fff;
+    margin-top: 2rem;
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 1rem;
+    }
+
+    nav ul li {
+        margin: 0 1rem;
+    }
+
+    .galeria-libros {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 2rem;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+}
